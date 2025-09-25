@@ -36,7 +36,7 @@ export default function Contactme() {
         />
         <span>I would like to receive the newsletter.</span>
       </div>
-      <button className='bg-orange-500 w-1/2 h-12 rounded-2xl p-2 ml-5 mt-5 text-white text-2xl'>Submit</button>
+      <button className='bg-orange-500 w-1/2 h-12 rounded-2xl p-2 ml-5 mt-5 text-white text-2xl cursor-pointer'>Submit</button>
     </div>
   );
 }

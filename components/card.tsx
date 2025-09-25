@@ -24,7 +24,7 @@ export default function Card() {
                     <LinkedInIcon fontSize='large'/>
                     <GoogleIcon fontSize='large'/>
                 </div>
-                <button className='bg-orange-500 w-full h-15 rounded-2xl p-2 mt-10 text-black text-2xl font-bold'>HIRE ME !!!</button>
+                <button className='bg-orange-500 w-full h-15 rounded-2xl p-2 mt-10 text-black text-2xl font-bold cursor-pointer'>HIRE ME !!!</button>
             </div>
         </div>
     )
